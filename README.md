@@ -33,3 +33,33 @@ RideBookingApp_Automation/
 │   │   │   │   ├── RideBookingTests.java   # Test scripts for ride booking
 │-- pom.xml  # Maven dependencies
 ```
+
+## How to Set Up and Run the Tests
+
+1. **Clone the Repository**
+   ```sh
+   git clone https://github.com/SherryAdams881/RideBooking_App_Automation.git
+   cd RideBookingApp_Automation
+   ```
+
+2. **Install Dependencies**
+   - Ensure **Appium Server** is running.
+   - Install dependencies using Maven:
+     ```sh
+     mvn clean install
+     ```
+
+3. **Start Appium Server**
+   ```sh
+   appium
+   ```
+
+4. **Run the Tests**
+   ```sh
+   mvn test
+   ```
+
+## Dependencies (Managed in `pom.xml`)
+- **Appium Java Client (7.5.1)**
+- **TestNG (7.8.0)**
+- **Selenium WebDriver (3.141.59)**
